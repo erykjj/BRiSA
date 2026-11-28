@@ -11,6 +11,12 @@
 ### Removed
 
 ____
+## [v4.3.0] - 2026-11-27
+### Changed
+
+- Updated chronological schedules
+- Updated JWPUB tile image
+
 ## [v4.2.0] - 2026-09-10
 ### Changed
 
@@ -160,6 +166,7 @@ ____
 - Testing release
 
 ____
+[v4.3.0]:https://github.com/erykjj/jwlFission-app/releases/tag/v4.3.0
 [v4.2.0]:https://github.com/erykjj/jwlFission-app/releases/tag/v4.2.0
 [v4.1.2]:https://github.com/erykjj/jwlFission-app/releases/tag/v4.1.2
 [v4.1.1]:https://github.com/erykjj/jwlFission-app/releases/tag/v4.1.1
